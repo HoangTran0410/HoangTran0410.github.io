@@ -640,10 +640,10 @@
   },
   "HoangTran0410/tv-remote": {
     "repo": "HoangTran0410/tv-remote",
-    "stars": 163,
+    "stars": 166,
     "forks": 37,
     "language": "Kotlin",
-    "pushedAt": "2026-12-14",
+    "pushedAt": "2026-12-15",
     "createdAt": "2026-10-12",
     "topics": [
       "adb",
@@ -734,7 +734,7 @@
     "stars": 11,
     "forks": 7,
     "language": "HTML",
-    "pushedAt": "2026-12-12",
+    "pushedAt": "2026-12-15",
     "createdAt": "2024-10-21",
     "topics": [
       "all-in-one",
@@ -783,10 +783,10 @@
   },
   "fb-aio/fb-aio.github.io": {
     "repo": "fb-aio/fb-aio.github.io",
-    "stars": 8,
+    "stars": 9,
     "forks": 4,
     "language": "HTML",
-    "pushedAt": "2026-12-12",
+    "pushedAt": "2026-12-15",
     "createdAt": "2024-12-12",
     "topics": [],
     "archived": false,
