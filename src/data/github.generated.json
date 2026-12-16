@@ -141,7 +141,7 @@
   },
   "HoangTran0410/LOL2D": {
     "repo": "HoangTran0410/LOL2D",
-    "stars": 15,
+    "stars": 16,
     "forks": 7,
     "language": "TypeScript",
     "pushedAt": "2026-10-17",
@@ -643,7 +643,7 @@
     "stars": 166,
     "forks": 37,
     "language": "Kotlin",
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "createdAt": "2026-10-12",
     "topics": [
       "adb",
@@ -734,7 +734,7 @@
     "stars": 11,
     "forks": 7,
     "language": "HTML",
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "createdAt": "2024-10-21",
     "topics": [
       "all-in-one",
@@ -753,7 +753,7 @@
   },
   "Useful-Scripts-Extension/useful-script": {
     "repo": "Useful-Scripts-Extension/useful-script",
-    "stars": 538,
+    "stars": 539,
     "forks": 98,
     "language": "JavaScript",
     "pushedAt": "2026-07-14",
@@ -786,7 +786,7 @@
     "stars": 9,
     "forks": 4,
     "language": "HTML",
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "createdAt": "2024-12-12",
     "topics": [],
     "archived": false,
