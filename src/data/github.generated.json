@@ -169,7 +169,7 @@
   },
   "HoangTran0410/RevealDeletedFBMessages": {
     "repo": "HoangTran0410/RevealDeletedFBMessages",
-    "stars": 158,
+    "stars": 157,
     "forks": 69,
     "language": "JavaScript",
     "pushedAt": "2023-10-11",
@@ -640,10 +640,10 @@
   },
   "HoangTran0410/tv-remote": {
     "repo": "HoangTran0410/tv-remote",
-    "stars": 197,
+    "stars": 200,
     "forks": 39,
     "language": "Kotlin",
-    "pushedAt": "2026-12-27",
+    "pushedAt": "2026-12-29",
     "createdAt": "2026-10-12",
     "topics": [
       "adb",
