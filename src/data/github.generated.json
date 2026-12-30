@@ -640,10 +640,10 @@
   },
   "HoangTran0410/tv-remote": {
     "repo": "HoangTran0410/tv-remote",
-    "stars": 200,
+    "stars": 203,
     "forks": 39,
     "language": "Kotlin",
-    "pushedAt": "2026-12-29",
+    "pushedAt": "2026-12-30",
     "createdAt": "2026-10-12",
     "topics": [
       "adb",
