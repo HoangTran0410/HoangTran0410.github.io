@@ -640,10 +640,10 @@
   },
   "HoangTran0410/tv-remote": {
     "repo": "HoangTran0410/tv-remote",
-    "stars": 203,
+    "stars": 209,
     "forks": 39,
     "language": "Kotlin",
-    "pushedAt": "2026-12-30",
+    "pushedAt": "2026-12-31",
     "createdAt": "2026-10-12",
     "topics": [
       "adb",
@@ -753,7 +753,7 @@
   },
   "Useful-Scripts-Extension/useful-script": {
     "repo": "Useful-Scripts-Extension/useful-script",
-    "stars": 540,
+    "stars": 541,
     "forks": 97,
     "language": "JavaScript",
     "pushedAt": "2026-07-14",
@@ -797,7 +797,7 @@
   },
   "moba2d-game/core": {
     "repo": "moba2d-game/core",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "language": "TypeScript",
     "pushedAt": "2026-11-14",
